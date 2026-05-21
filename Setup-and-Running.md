@@ -11,6 +11,7 @@
   cd idata2301-group11
   npm install
   cp .env.example .env
+  ```
 
   Environment Variables
 
