@@ -1,5 +1,3 @@
-# RoamRoute — Project Wiki
-
   RoamRoute is a student project for IDATA2301/2306 (Group 11) at NTNU. It is a full-stack trip-booking web application that lets users
   browse, filter, and book trip packages combining destinations, flights, and hotels.
 
